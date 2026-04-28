@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Environment variables (VERY IMPORTANT 🚨)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Optional: coverage
+coverage/
+
+# Optional: misc
+*.local
+
+backend/node_modules/
+frontend/node_modules/
+
+backend/.env
+frontend/.env
+
+dist/
+build/
